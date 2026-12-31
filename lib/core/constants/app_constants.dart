@@ -5,6 +5,8 @@ class AppConstants {
   // ==========================================
   // API BASE URLS & NETWORK CONFIGURATION
   // ==========================================
+  // static const String apiBaseUrl =
+  //     'https://nondiastatic-representational-liana.ngrok-free.dev/api/v1';
   static const String apiBaseUrl =
       'https://backend.placfy.com/api/v1';
   static const String apiLocalBaseUrl = 'http://127.0.0.1:8000/api/v1';
